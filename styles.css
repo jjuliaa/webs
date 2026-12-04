@@ -130,8 +130,7 @@ a {
   top: 2rem;
   right: 2rem;
   z-index: 20;
-  width: clamp(8rem, 9vw, 13rem);
-  aspect-ratio: 4013 / 3674;
+  width: clamp(15rem, 15vw, 21rem);
   overflow: hidden;
   border: 0;
   background: transparent;
@@ -139,11 +138,9 @@ a {
 }
 
 .corner-icon img {
-  position: absolute;
-  inset: 0;
+  display: block;
   width: 100%;
-  height: 100%;
-  object-fit: contain;
+  height: auto;
 }
 
 .exploration-stage {
@@ -188,6 +185,7 @@ a {
 
 .research-questions-page .intro-stack {
   z-index: 30;
+  pointer-events: none;
 }
 
 .research-questions-page .site-links {
@@ -561,6 +559,13 @@ a {
   color: #005fbd;
 }
 
+.research-statement__banner {
+  display: block;
+  width: min(100%, 64rem);
+  height: auto;
+  margin: 0 0 2rem;
+}
+
 .research-statement p {
   text-align: left;
 }
@@ -856,6 +861,7 @@ a {
 
   .corner-icon {
     position: absolute;
+    width: clamp(13rem, 36vw, 16rem);
   }
 
   .intro-stack,
